@@ -1,0 +1,14 @@
+exchange: binance
+market: futures_um
+symbol: BTCUSDT
+intervals: [1m, 3m, 15m, 1h, 4h, 1d, 3d, 7d]
+start_date: "2021-01-01"
+end_date: null
+timezone: UTC
+storage:
+  root: data
+  format: csv
+binance:
+  base_url: https://fapi.binance.com
+  klines_path: /fapi/v1/klines
+  request_limit: 1500

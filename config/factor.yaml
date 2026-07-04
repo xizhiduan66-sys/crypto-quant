@@ -1,0 +1,17 @@
+horizons: [3, 5, 10, 20, 60]
+ic_frequency: M
+
+factor_groups:
+  - id: close_ma_atr
+    name: 均线ATR偏离因子
+    category: 趋势偏离
+    formula: "(Close - MA(Close, N)) / ATR(N)"
+    description: "衡量收盘价相对均线的偏离程度，并用ATR进行波动率标准化。"
+    status: active
+    enabled: true
+    direction: unknown
+    inputs: [close, high, low]
+    params:
+      N: [14, 20, 60]
+    intervals: [1m, 3m, 15m, 1h, 4h, 1d, 3d, 7d]
+    tags: [trend, atr, mean_deviation]

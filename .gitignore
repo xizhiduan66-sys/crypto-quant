@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local/generated research data is large (4GB+) and includes files too large for GitHub.
+data/
+
+# Streamlit/local runtime files
+.streamlit/secrets.toml
+.env
